@@ -1,0 +1,705 @@
+{
+  "configuration": {
+    "encoder_mode": "per_pretoken",
+    "cache_capacity": 131072,
+    "cache_max_bytes": 33554432
+  },
+  "timing_note": "Sequential fresh process and empty tokenizer cache per full run. Encoding includes reading, token counts and ID hashing; tokenizer loading excluded. Linux VmHWM includes loading. Filesystem cache uncontrolled.",
+  "longest_vocabulary_tokens": {
+    "tinystories_10k": {
+      "vocab_entries": 10000,
+      "max_token_bytes": 15,
+      "top10_longest_tokens": [
+        {
+          "id": 7160,
+          "bytes": 15,
+          "hex": "206163636f6d706c6973686d656e74",
+          "text_repr": "' accomplishment'"
+        },
+        {
+          "id": 9143,
+          "bytes": 15,
+          "hex": "206469736170706f696e746d656e74",
+          "text_repr": "' disappointment'"
+        },
+        {
+          "id": 9379,
+          "bytes": 15,
+          "hex": "20726573706f6e736962696c697479",
+          "text_repr": "' responsibility'"
+        },
+        {
+          "id": 3228,
+          "bytes": 14,
+          "hex": "20756e636f6d666f727461626c65",
+          "text_repr": "' uncomfortable'"
+        },
+        {
+          "id": 3515,
+          "bytes": 14,
+          "hex": "20636f6d70617373696f6e617465",
+          "text_repr": "' compassionate'"
+        },
+        {
+          "id": 5319,
+          "bytes": 14,
+          "hex": "20756e6465727374616e64696e67",
+          "text_repr": "' understanding'"
+        },
+        {
+          "id": 6386,
+          "bytes": 14,
+          "hex": "206e65696768626f7572686f6f64",
+          "text_repr": "' neighbourhood'"
+        },
+        {
+          "id": 6497,
+          "bytes": 14,
+          "hex": "20556e666f7274756e6174656c79",
+          "text_repr": "' Unfortunately'"
+        },
+        {
+          "id": 6874,
+          "bytes": 14,
+          "hex": "2064657465726d696e6174696f6e",
+          "text_repr": "' determination'"
+        },
+        {
+          "id": 7756,
+          "bytes": 14,
+          "hex": "20656e636f75726167656d656e74",
+          "text_repr": "' encouragement'"
+        }
+      ]
+    },
+    "owt_32k": {
+      "vocab_entries": 32000,
+      "max_token_bytes": 64,
+      "top10_longest_tokens": [
+        {
+          "id": 25822,
+          "bytes": 64,
+          "hex": "c383c382c383c382c383c382c383c382c383c382c383c382c383c382c383c382c383c382c383c382c383c382c383c382c383c382c383c382c383c382c383c382",
+          "text_repr": "'ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ'"
+        },
+        {
+          "id": 25836,
+          "bytes": 64,
+          "hex": "2d2d2d2d2d2d2d2d2d2d2d2d2d2d2d2d2d2d2d2d2d2d2d2d2d2d2d2d2d2d2d2d2d2d2d2d2d2d2d2d2d2d2d2d2d2d2d2d2d2d2d2d2d2d2d2d2d2d2d2d2d2d2d2d",
+          "text_repr": "'----------------------------------------------------------------'"
+        },
+        {
+          "id": 31274,
+          "bytes": 48,
+          "hex": "e28094e28094e28094e28094e28094e28094e28094e28094e28094e28094e28094e28094e28094e28094e28094e28094",
+          "text_repr": "'————————————————'"
+        },
+        {
+          "id": 10900,
+          "bytes": 32,
+          "hex": "2d2d2d2d2d2d2d2d2d2d2d2d2d2d2d2d2d2d2d2d2d2d2d2d2d2d2d2d2d2d2d2d",
+          "text_repr": "'--------------------------------'"
+        },
+        {
+          "id": 15947,
+          "bytes": 32,
+          "hex": "5f5f5f5f5f5f5f5f5f5f5f5f5f5f5f5f5f5f5f5f5f5f5f5f5f5f5f5f5f5f5f5f",
+          "text_repr": "'________________________________'"
+        },
+        {
+          "id": 16885,
+          "bytes": 32,
+          "hex": "c383c382c383c382c383c382c383c382c383c382c383c382c383c382c383c382",
+          "text_repr": "'ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ'"
+        },
+        {
+          "id": 25146,
+          "bytes": 32,
+          "hex": "3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d",
+          "text_repr": "'================================'"
+        },
+        {
+          "id": 28585,
+          "bytes": 32,
+          "hex": "2e2e2e2e2e2e2e2e2e2e2e2e2e2e2e2e2e2e2e2e2e2e2e2e2e2e2e2e2e2e2e2e",
+          "text_repr": "'................................'"
+        },
+        {
+          "id": 31162,
+          "bytes": 32,
+          "hex": "2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a",
+          "text_repr": "'********************************'"
+        },
+        {
+          "id": 15279,
+          "bytes": 24,
+          "hex": "e28094e28094e28094e28094e28094e28094e28094e28094",
+          "text_repr": "'————————'"
+        }
+      ]
+    }
+  },
+  "first_10_document_compression": [
+    {
+      "tokenizer": "tinystories_10k",
+      "dataset": "tinystories_valid_first10",
+      "documents": 10,
+      "input_bytes_utf8": 10908,
+      "token_count": 2697,
+      "bytes_per_token": 4.044493882091213,
+      "tokens_per_byte": 0.24724972497249725,
+      "roundtrip_exact": true,
+      "streaming_matches_encode": true
+    },
+    {
+      "tokenizer": "owt_32k",
+      "dataset": "owt_valid_first10",
+      "documents": 10,
+      "input_bytes_utf8": 50590,
+      "token_count": 11211,
+      "bytes_per_token": 4.512532334314512,
+      "tokens_per_byte": 0.22160506028859459,
+      "roundtrip_exact": true,
+      "streaming_matches_encode": true
+    },
+    {
+      "tokenizer": "tinystories_10k",
+      "dataset": "owt_valid_first10_cross_domain",
+      "documents": 10,
+      "input_bytes_utf8": 50590,
+      "token_count": 14831,
+      "bytes_per_token": 3.411098375025285,
+      "tokens_per_byte": 0.2931607036963827,
+      "roundtrip_exact": true,
+      "streaming_matches_encode": true
+    },
+    {
+      "tokenizer": "owt_32k",
+      "dataset": "tinystories_valid_first10_cross_domain",
+      "documents": 10,
+      "input_bytes_utf8": 10908,
+      "token_count": 2797,
+      "bytes_per_token": 3.899892742223811,
+      "tokens_per_byte": 0.2564173083975064,
+      "roundtrip_exact": true,
+      "streaming_matches_encode": true
+    }
+  ],
+  "full_validation_encoding": [
+    {
+      "tokenizer": "tinystories_10k",
+      "dataset": "tinystories_valid",
+      "input_bytes_on_disk": 22502601,
+      "token_count": 5465883,
+      "ids_sha256_native_uint32": "c1a7bf0bacd3b5b6d64f0a49d204aa83253f742d79f6565aca1b514d0328fe30",
+      "encoder_settings": {
+        "pair_batching": false,
+        "batch_size_bytes": 16384,
+        "batch_max_items": 4096,
+        "cache_capacity": 131072,
+        "cache_max_bytes": 33554432,
+        "cache_max_pretoken_bytes": 256
+      },
+      "bytes_per_token": 4.116919626709902,
+      "tokens_per_byte": 0.24290005408708087,
+      "encode_seconds": 4.536461548006628,
+      "throughput_bytes_per_second": 4960386.142783001,
+      "throughput_mib_per_second": 4.730592863829614,
+      "pile_825GB_decimal_estimate_seconds": 166317.6971011248,
+      "top10_token_frequency_in_validation": [
+        {
+          "id": 46,
+          "bytes": 1,
+          "hex": "2e",
+          "text_repr": "'.'",
+          "count": 421632
+        },
+        {
+          "id": 44,
+          "bytes": 1,
+          "hex": "2c",
+          "text_repr": "','",
+          "count": 235448
+        },
+        {
+          "id": 263,
+          "bytes": 4,
+          "hex": "20746865",
+          "text_repr": "' the'",
+          "count": 211041
+        },
+        {
+          "id": 267,
+          "bytes": 4,
+          "hex": "20616e64",
+          "text_repr": "' and'",
+          "count": 196057
+        },
+        {
+          "id": 259,
+          "bytes": 2,
+          "hex": "2061",
+          "text_repr": "' a'",
+          "count": 152185
+        },
+        {
+          "id": 10,
+          "bytes": 1,
+          "hex": "0a",
+          "text_repr": "'\\n'",
+          "count": 151989
+        },
+        {
+          "id": 266,
+          "bytes": 3,
+          "hex": "20746f",
+          "text_repr": "' to'",
+          "count": 150530
+        },
+        {
+          "id": 283,
+          "bytes": 4,
+          "hex": "20776173",
+          "text_repr": "' was'",
+          "count": 108022
+        },
+        {
+          "id": 312,
+          "bytes": 5,
+          "hex": "2054686579",
+          "text_repr": "' They'",
+          "count": 52425
+        },
+        {
+          "id": 309,
+          "bytes": 3,
+          "hex": "206974",
+          "text_repr": "' it'",
+          "count": 51676
+        }
+      ],
+      "rss_before_encode_bytes": 37097472,
+      "rss_after_encode_bytes": 38670336,
+      "process_peak_rss_bytes": 38670336,
+      "process_peak_rss_mib": 36.87890625,
+      "encoding_stats": {
+        "pretokens": 5419001,
+        "cache_hits": 5393514,
+        "cache_misses": 25487,
+        "batch_duplicates": 12376,
+        "unique_computations": 13111,
+        "batches": 1374,
+        "pair_dispatches": null,
+        "actual_merges": null,
+        "cache_evictions": 0,
+        "cache_skips": 0,
+        "fallback_batches": 0,
+        "max_batch_input_bytes": 16384,
+        "max_batch_items": 4096,
+        "max_batch_unique": 765,
+        "cache_entries": 13111,
+        "cache_accounted_bytes": 3009452,
+        "cache_hit_rate": 0.9952967345826288,
+        "batch_dedup_rate": 0.48558088437242514,
+        "batch_rank_monotone": true,
+        "pair_batching": false
+      },
+      "rss_note": "Linux /proc/self/status VmHWM; includes this executable's imports/tokenizer loading, excludes pre-exec inherited high-water.",
+      "rss_peak_sample_phase": "Immediately after encoding, before frequency ranking/report construction"
+    },
+    {
+      "tokenizer": "owt_32k",
+      "dataset": "owt_valid",
+      "input_bytes_on_disk": 289998753,
+      "token_count": 66401098,
+      "ids_sha256_native_uint32": "4414fbc84ecc3ff0573d18cfef160d08b8f31a4878b83db5d0207bbf62a98435",
+      "encoder_settings": {
+        "pair_batching": false,
+        "batch_size_bytes": 16384,
+        "batch_max_items": 4096,
+        "cache_capacity": 131072,
+        "cache_max_bytes": 33554432,
+        "cache_max_pretoken_bytes": 256
+      },
+      "bytes_per_token": 4.367378879789006,
+      "tokens_per_byte": 0.22897028802051436,
+      "encode_seconds": 84.73567766300403,
+      "throughput_bytes_per_second": 3422392.562355287,
+      "throughput_mib_per_second": 3.2638478873780126,
+      "pile_825GB_decimal_estimate_seconds": 241059.42990719798,
+      "top10_token_frequency_in_validation": [
+        {
+          "id": 262,
+          "bytes": 4,
+          "hex": "20746865",
+          "text_repr": "' the'",
+          "count": 2399339
+        },
+        {
+          "id": 44,
+          "bytes": 1,
+          "hex": "2c",
+          "text_repr": "','",
+          "count": 2349103
+        },
+        {
+          "id": 10,
+          "bytes": 1,
+          "hex": "0a",
+          "text_repr": "'\\n'",
+          "count": 2301018
+        },
+        {
+          "id": 46,
+          "bytes": 1,
+          "hex": "2e",
+          "text_repr": "'.'",
+          "count": 2233912
+        },
+        {
+          "id": 284,
+          "bytes": 3,
+          "hex": "20746f",
+          "text_repr": "' to'",
+          "count": 1278811
+        },
+        {
+          "id": 288,
+          "bytes": 3,
+          "hex": "206f66",
+          "text_repr": "' of'",
+          "count": 1227644
+        },
+        {
+          "id": 294,
+          "bytes": 4,
+          "hex": "20616e64",
+          "text_repr": "' and'",
+          "count": 1127845
+        },
+        {
+          "id": 258,
+          "bytes": 2,
+          "hex": "2061",
+          "text_repr": "' a'",
+          "count": 1032462
+        },
+        {
+          "id": 287,
+          "bytes": 3,
+          "hex": "20696e",
+          "text_repr": "' in'",
+          "count": 835021
+        },
+        {
+          "id": 317,
+          "bytes": 5,
+          "hex": "2074686174",
+          "text_repr": "' that'",
+          "count": 563366
+        }
+      ],
+      "rss_before_encode_bytes": 52871168,
+      "rss_after_encode_bytes": 96538624,
+      "process_peak_rss_bytes": 93601792,
+      "process_peak_rss_mib": 89.265625,
+      "encoding_stats": {
+        "pretokens": 60137292,
+        "cache_hits": 58482481,
+        "cache_misses": 1654811,
+        "batch_duplicates": 508452,
+        "unique_computations": 1146359,
+        "batches": 17734,
+        "pair_dispatches": null,
+        "actual_merges": null,
+        "cache_evictions": 1015282,
+        "cache_skips": 5,
+        "fallback_batches": 0,
+        "max_batch_input_bytes": 16384,
+        "max_batch_items": 4096,
+        "max_batch_unique": 1202,
+        "cache_entries": 131072,
+        "cache_accounted_bytes": 30983879,
+        "cache_hit_rate": 0.9724827815658876,
+        "batch_dedup_rate": 0.307256840811428,
+        "batch_rank_monotone": true,
+        "pair_batching": false
+      },
+      "rss_note": "Linux /proc/self/status VmHWM; includes this executable's imports/tokenizer loading, excludes pre-exec inherited high-water.",
+      "rss_peak_sample_phase": "Immediately after encoding, before frequency ranking/report construction"
+    },
+    {
+      "tokenizer": "owt_32k",
+      "dataset": "tinystories_valid",
+      "input_bytes_on_disk": 22502601,
+      "token_count": 5617816,
+      "ids_sha256_native_uint32": "fbdcd96fa43c665142b67e0bb8ad23f1db5c3b23c26c58854ef21feec08f8480",
+      "encoder_settings": {
+        "pair_batching": false,
+        "batch_size_bytes": 16384,
+        "batch_max_items": 4096,
+        "cache_capacity": 131072,
+        "cache_max_bytes": 33554432,
+        "cache_max_pretoken_bytes": 256
+      },
+      "bytes_per_token": 4.005578146382865,
+      "tokens_per_byte": 0.24965185135709422,
+      "encode_seconds": 4.775638096034527,
+      "throughput_bytes_per_second": 4711956.925438956,
+      "throughput_mib_per_second": 4.493672299803692,
+      "pile_825GB_decimal_estimate_seconds": 175086.49018966674,
+      "top10_token_frequency_in_validation": [
+        {
+          "id": 46,
+          "bytes": 1,
+          "hex": "2e",
+          "text_repr": "'.'",
+          "count": 421620
+        },
+        {
+          "id": 44,
+          "bytes": 1,
+          "hex": "2c",
+          "text_repr": "','",
+          "count": 235437
+        },
+        {
+          "id": 262,
+          "bytes": 4,
+          "hex": "20746865",
+          "text_repr": "' the'",
+          "count": 211031
+        },
+        {
+          "id": 294,
+          "bytes": 4,
+          "hex": "20616e64",
+          "text_repr": "' and'",
+          "count": 196057
+        },
+        {
+          "id": 10,
+          "bytes": 1,
+          "hex": "0a",
+          "text_repr": "'\\n'",
+          "count": 157831
+        },
+        {
+          "id": 258,
+          "bytes": 2,
+          "hex": "2061",
+          "text_repr": "' a'",
+          "count": 152295
+        },
+        {
+          "id": 284,
+          "bytes": 3,
+          "hex": "20746f",
+          "text_repr": "' to'",
+          "count": 150533
+        },
+        {
+          "id": 359,
+          "bytes": 4,
+          "hex": "20776173",
+          "text_repr": "' was'",
+          "count": 108030
+        },
+        {
+          "id": 1079,
+          "bytes": 5,
+          "hex": "2054686579",
+          "text_repr": "' They'",
+          "count": 52425
+        },
+        {
+          "id": 340,
+          "bytes": 3,
+          "hex": "206974",
+          "text_repr": "' it'",
+          "count": 51800
+        }
+      ],
+      "rss_before_encode_bytes": 52723712,
+      "rss_after_encode_bytes": 52985856,
+      "process_peak_rss_bytes": 62263296,
+      "process_peak_rss_mib": 59.37890625,
+      "encoding_stats": {
+        "pretokens": 5419001,
+        "cache_hits": 5393514,
+        "cache_misses": 25487,
+        "batch_duplicates": 12376,
+        "unique_computations": 13111,
+        "batches": 1374,
+        "pair_dispatches": null,
+        "actual_merges": null,
+        "cache_evictions": 0,
+        "cache_skips": 0,
+        "fallback_batches": 0,
+        "max_batch_input_bytes": 16384,
+        "max_batch_items": 4096,
+        "max_batch_unique": 765,
+        "cache_entries": 13111,
+        "cache_accounted_bytes": 2994932,
+        "cache_hit_rate": 0.9952967345826288,
+        "batch_dedup_rate": 0.48558088437242514,
+        "batch_rank_monotone": true,
+        "pair_batching": false
+      },
+      "rss_note": "Linux /proc/self/status VmHWM; includes this executable's imports/tokenizer loading, excludes pre-exec inherited high-water.",
+      "rss_peak_sample_phase": "Immediately after encoding, before frequency ranking/report construction"
+    },
+    {
+      "tokenizer": "tinystories_10k",
+      "dataset": "owt_valid",
+      "input_bytes_on_disk": 289998753,
+      "token_count": 91369966,
+      "ids_sha256_native_uint32": "d359417c5002be031577e87dbf06896b144eda078cf6244a0dc81f81fdf2e0e8",
+      "encoder_settings": {
+        "pair_batching": false,
+        "batch_size_bytes": 16384,
+        "batch_max_items": 4096,
+        "cache_capacity": 131072,
+        "cache_max_bytes": 33554432,
+        "cache_max_pretoken_bytes": 256
+      },
+      "bytes_per_token": 3.1738958182385666,
+      "tokens_per_byte": 0.3150702030777353,
+      "encode_seconds": 80.81066945602652,
+      "throughput_bytes_per_second": 3588619.608674373,
+      "throughput_mib_per_second": 3.422374352144597,
+      "pile_825GB_decimal_estimate_seconds": 229893.41027001545,
+      "top10_token_frequency_in_validation": [
+        {
+          "id": 44,
+          "bytes": 1,
+          "hex": "2c",
+          "text_repr": "','",
+          "count": 2421489
+        },
+        {
+          "id": 263,
+          "bytes": 4,
+          "hex": "20746865",
+          "text_repr": "' the'",
+          "count": 2411227
+        },
+        {
+          "id": 46,
+          "bytes": 1,
+          "hex": "2e",
+          "text_repr": "'.'",
+          "count": 2359735
+        },
+        {
+          "id": 10,
+          "bytes": 1,
+          "hex": "0a",
+          "text_repr": "'\\n'",
+          "count": 2301018
+        },
+        {
+          "id": 115,
+          "bytes": 1,
+          "hex": "73",
+          "text_repr": "'s'",
+          "count": 1333203
+        },
+        {
+          "id": 266,
+          "bytes": 3,
+          "hex": "20746f",
+          "text_repr": "' to'",
+          "count": 1303781
+        },
+        {
+          "id": 370,
+          "bytes": 3,
+          "hex": "206f66",
+          "text_repr": "' of'",
+          "count": 1227868
+        },
+        {
+          "id": 267,
+          "bytes": 4,
+          "hex": "20616e64",
+          "text_repr": "' and'",
+          "count": 1128096
+        },
+        {
+          "id": 259,
+          "bytes": 2,
+          "hex": "2061",
+          "text_repr": "' a'",
+          "count": 1075353
+        },
+        {
+          "id": 313,
+          "bytes": 3,
+          "hex": "20696e",
+          "text_repr": "' in'",
+          "count": 886317
+        }
+      ],
+      "rss_before_encode_bytes": 37122048,
+      "rss_after_encode_bytes": 81199104,
+      "process_peak_rss_bytes": 80281600,
+      "process_peak_rss_mib": 76.5625,
+      "encoding_stats": {
+        "pretokens": 60137292,
+        "cache_hits": 58482481,
+        "cache_misses": 1654811,
+        "batch_duplicates": 508452,
+        "unique_computations": 1146359,
+        "batches": 17734,
+        "pair_dispatches": null,
+        "actual_merges": null,
+        "cache_evictions": 1015282,
+        "cache_skips": 5,
+        "fallback_batches": 0,
+        "max_batch_input_bytes": 16384,
+        "max_batch_items": 4096,
+        "max_batch_unique": 1202,
+        "cache_entries": 131072,
+        "cache_accounted_bytes": 32163431,
+        "cache_hit_rate": 0.9724827815658876,
+        "batch_dedup_rate": 0.307256840811428,
+        "batch_rank_monotone": true,
+        "pair_batching": false
+      },
+      "rss_note": "Linux /proc/self/status VmHWM; includes this executable's imports/tokenizer loading, excludes pre-exec inherited high-water.",
+      "rss_peak_sample_phase": "Immediately after encoding, before frequency ranking/report construction"
+    }
+  ],
+  "pile_extrapolation": {
+    "assumed_input_bytes_decimal": 825000000000,
+    "warning": "Linear extrapolation from validation throughput only; actual Pile throughput may differ by corpus and storage system."
+  },
+  "verification": {
+    "all_sample_roundtrips_exact": true,
+    "all_sample_chunked_encodings_match_encode": true,
+    "longest_vocab_tokens_match_historical": true,
+    "full_id_hashes_recorded": true,
+    "pytest_result": "50 passed, 1 xpassed",
+    "junit_suite": {
+      "name": "pytest",
+      "errors": "0",
+      "failures": "0",
+      "skipped": "0",
+      "tests": "51",
+      "time": "7.802",
+      "timestamp": "2026-11-12T11:14:23.211255+08:00",
+      "hostname": "localhost"
+    },
+    "previous_three_full_runs_match_historical": true,
+    "full_validation_matrix_complete": true,
+    "new_TS10k_on_OWT_full_run_has_no_historical_full_baseline": true
+  },
+  "owt_full_cross_domain_comparison": {
+    "TS10k_token_count": 91369966,
+    "OWT32k_token_count": 66401098,
+    "additional_tokens": 24968868,
+    "additional_token_fraction": 0.3760309505725341,
+    "bytes_per_token_reduction_fraction": 0.27327216035080926
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "new_completed": true,
+  "new_wall_seconds": 513.904488442,
+  "new_parent_peak_rss_bytes": 3026657280,
+  "new_phase_times_seconds": {
+    "pretoken_count_seconds": 300.21806024498073,
+    "sequence_build_seconds": 9.862503463984467,
+    "initial_pair_index_seconds": 26.43078226200305,
+    "merge_seconds": 176.0829465209972,
+    "train_bpe_total_seconds": 512.6004911129712
+  },
+  "old_compact_completed": false,
+  "old_compact_stopped_wall_seconds": 20732.612771530985,
+  "old_compact_phase_times_seconds": {
+    "pretoken_count_seconds": 277.5,
+    "sequence_build_seconds": 9.92,
+    "initial_pair_index_seconds": 23.04
+  },
+  "old_compact_last_explicit_progress": [
+    20361,
+    20677,
+    32000,
+    20420
+  ],
+  "old_compact_last_logged_pair_round_in_new_trace": 20638,
+  "old_logged_pair_choices_and_frequencies_matching_new_trace": 3578,
+  "note": "Old compact run was interrupted. Its observed runtime and RSS do not represent a completed full training benchmark.",
+  "new_result_integrity": "32000 vocabulary entries, 31743 merges, operand availability, metrics count and live-edge/heap counts checked"
+}

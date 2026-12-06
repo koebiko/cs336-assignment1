@@ -1,0 +1,78 @@
+{
+  "implementation": "compact_arrays_indexed_max_heap_parallel_pretoken",
+  "input_path": "data/owt_train.txt",
+  "input_size_bytes": 11920511059,
+  "vocab_size_target": 32000,
+  "vocab_size_actual": 32000,
+  "merge_count": 31743,
+  "special_tokens": [
+    "<|endoftext|>"
+  ],
+  "chunk_size_bytes": 4194304,
+  "pretoken_workers": 4,
+  "python_version": "3.13.18",
+  "platform": "Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.43",
+  "phase_times_seconds": {
+    "pretoken_count_seconds": 300.21806024498073,
+    "sequence_build_seconds": 9.862503463984467,
+    "initial_pair_index_seconds": 26.43078226200305,
+    "merge_seconds": 176.0829465209972,
+    "train_bpe_total_seconds": 512.6004911129712
+  },
+  "phase_end_rss_bytes": {
+    "pretoken_count_seconds": 982364160,
+    "sequence_build_seconds": 1944514560,
+    "initial_pair_index_seconds": 1944514560,
+    "merge_seconds": 3026657280,
+    "train_bpe_total_seconds": 3026657280
+  },
+  "parent_process_peak_rss_bytes": 3026657280,
+  "compact_storage": {
+    "node_count": 63795954,
+    "sequence_count": 6601893,
+    "initial_edge_count": 57194061,
+    "token_itemsize": 2,
+    "index_itemsize": 4,
+    "array_payload_bytes": 1482733708,
+    "array_payload_bytes_by_field": {
+      "tokens": 127591908,
+      "previous": 255183816,
+      "following": 255183816,
+      "sequence_ids": 255183816,
+      "occ_previous": 255183816,
+      "occ_following": 255183816,
+      "offsets": 26407576,
+      "frequencies": 52815144
+    },
+    "merge_metrics_summary": {
+      "strategy": "indexed",
+      "rounds": 31743,
+      "totals": {
+        "select_seconds": 0.047002542996779084,
+        "collect_seconds": 9.926040481135715,
+        "sort_seconds": 0.4914560166071169,
+        "local_merge_seconds": 137.8618239107309,
+        "heap_update_seconds": 25.50268641411094,
+        "P_before": 62849282448,
+        "D_touched": 7252873,
+        "D_changed": 7252734,
+        "actual_merges": 37818549,
+        "candidate_count": 38407211
+      },
+      "max_P": 3189757,
+      "max_D": 6939,
+      "mean_P": 1979941.4815234854,
+      "mean_D": 228.48732003906372,
+      "active_edges": 19375512,
+      "heap_entries": 3189963
+    },
+    "final_pair_types": 3189963
+  },
+  "merge_metrics_path": "outputs/tokenizer/owt-32k-indexed-compact-heap-parallel4-merge-metrics.jsonl",
+  "train_bpe_wall_seconds": 513.8425554079586,
+  "save_artifacts_seconds": 0.06188952503725886,
+  "total_wall_seconds": 513.904488442,
+  "vocab_path": "outputs/tokenizer/owt-32k-indexed-compact-heap-parallel4-vocab.json",
+  "merges_path": "outputs/tokenizer/owt-32k-indexed-compact-heap-parallel4-merges.json",
+  "training_log_path": "outputs/tokenizer/owt-32k-indexed-compact-heap-parallel4-training.log"
+}

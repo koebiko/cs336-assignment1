@@ -1,0 +1,24 @@
+# generation sample
+
+```json
+{
+  "ckpt": "outputs/runs/full-327m/ckpt.pt",
+  "iteration": 40000,
+  "n_prompt": 4,
+  "n_new": 191,
+  "n_total": 195,
+  "temperature": 0.8,
+  "top_p": 0.9,
+  "prompt_from_valid": 0,
+  "seed": 1234,
+  "hit_eot": true
+}
+```
+
+```text
+Once upon a time, there was a little girl named Lily. She had a big, red ball. She loved to play with her ball every day. One day, Lily saw her friend, Tom, playing with a blue ball. Tom was very good at playing with the blue ball.
+Lily said, "Hi Tom! Can I play with your blue ball?" Tom said, "No, it's my ball. You can't play with it." Lily felt sad and went home.
+Lily's mom saw her sad face and asked, "Why are you sad, Lily?" Lily told her mom about Tom and the blue ball. Her mom said, "You can play with Tom, but you must be nice to him."
+Lily thought about it and said, "Okay, Tom. I will be nice." They played together and had a lot of fun. In the end, Lily's mom let her play with Tom and the blue ball.
+<|endoftext|>
+```

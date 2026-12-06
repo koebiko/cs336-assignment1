@@ -1,0 +1,8 @@
+# Windows 上检出会用 CRLF，这里统一按"仓库内 LF、工作区随意"处理，
+# 避免整流器/编辑器改换行符后被 git 当成 30 个文件的改动。
+* text=auto
+
+# 二进制文件不做换行转换
+*.png binary
+*.pt  binary
+*.bin binary

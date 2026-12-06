@@ -1,0 +1,27 @@
+{
+  "implementation": "indexed_occurrences_string_counter_parallel_pretoken",
+  "input_path": "data/TinyStoriesV2-GPT4-train.txt",
+  "input_size_bytes": 2227753162,
+  "vocab_size_target": 10000,
+  "vocab_size_actual": 10000,
+  "merge_count": 9743,
+  "special_tokens": [
+    "<|endoftext|>"
+  ],
+  "chunk_size_bytes": 33554432,
+  "pretoken_workers": 4,
+  "python_version": "3.13.18",
+  "platform": "Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.43",
+  "phase_times_seconds": {
+    "pretoken_count_seconds": 43.714605610002764,
+    "sequence_build_seconds": 0.20228795299772173,
+    "initial_pair_index_seconds": 0.4551491810125299,
+    "merge_seconds": 114.81663312896853,
+    "train_bpe_total_seconds": 159.1897840569727
+  },
+  "train_bpe_wall_seconds": 159.23135239002295,
+  "save_artifacts_seconds": 0.023845197050832212,
+  "total_wall_seconds": 159.25523347203853,
+  "vocab_path": "outputs/tokenizer/tinystories-10k-indexed-str-parallel4-sweep-vocab.json",
+  "merges_path": "outputs/tokenizer/tinystories-10k-indexed-str-parallel4-sweep-merges.json"
+}
